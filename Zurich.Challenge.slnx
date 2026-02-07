@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Zurich.Challenge.Api/Zurich.Challenge.Api.csproj" />
+    <Project Path="Zurich.Challenge.Application/Zurich.Challenge.Application.csproj" />
+    <Project Path="Zurich.Challenge.Domain/Zurich.Challenge.Domain.csproj" />
+    <Project Path="Zurich.Challenge.Infrastructure/Zurich.Challenge.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Zurich.Challenge.Tests/Zurich.Challenge.Tests.csproj" />
+  </Folder>
+</Solution>
