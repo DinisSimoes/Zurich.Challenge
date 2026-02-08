@@ -1,11 +1,11 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="Zurich.Challenge.Api/Zurich.Challenge.Api.csproj" />
-    <Project Path="Zurich.Challenge.Application/Zurich.Challenge.Application.csproj" />
-    <Project Path="Zurich.Challenge.Domain/Zurich.Challenge.Domain.csproj" />
-    <Project Path="Zurich.Challenge.Infrastructure/Zurich.Challenge.Infrastructure.csproj" />
+    <Project Path="src/Zurich.Challenge.Api/Zurich.Challenge.Api.csproj" />
+    <Project Path="src/Zurich.Challenge.Application/Zurich.Challenge.Application.csproj" />
+    <Project Path="src/Zurich.Challenge.Domain/Zurich.Challenge.Domain.csproj" />
+    <Project Path="src/Zurich.Challenge.Infrastructure/Zurich.Challenge.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="Zurich.Challenge.Tests/Zurich.Challenge.Tests.csproj" />
+    <Project Path="Zurich.Domain.Tests/Zurich.Domain.Tests.csproj" Id="052de9f3-74d2-4deb-bb28-45449e6a4bce" />
   </Folder>
 </Solution>
