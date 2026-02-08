@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Zurich.Challenge.Domain\Zurich.Challenge.Domain.csproj" />
+    <ProjectReference Include="..\src\Zurich.Challenge.Domain\Zurich.Challenge.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
