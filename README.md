@@ -13,7 +13,8 @@ Este projeto prioriza a qualidade do domínio e a proteção das regras de negó
 🚧 Em desenvolvimento.
 
 ✔ Domínio modelado  
-✔ Regras de negócio implementadas  
+✔ Regras de negócio implementadas
+✔ Application layer (use cases)
 ✔ Testes de unidade  
 ✔ Documentação inicial  
 
