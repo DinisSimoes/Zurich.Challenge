@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Zurich.Challenge.Domain.Services;
+﻿using Zurich.Challenge.Domain.Services;
 using Zurich.Challenge.Domain.ValueObjects;
 
 namespace Zurich.Domain.Tests.Services

@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Zurich.Challenge.Domain.Entities;
+﻿using Zurich.Challenge.Domain.Entities;
 
 namespace Zurich.Domain.Tests.Entities
 {

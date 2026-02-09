@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zurich.Challenge.Domain.Common
+﻿namespace Zurich.Challenge.Domain.Common
 {
     public abstract class Entity
     {

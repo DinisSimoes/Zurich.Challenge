@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zurich.Challenge.Domain.ValueObjects
+﻿namespace Zurich.Challenge.Domain.ValueObjects
 {
     public readonly struct Percentage
     {
