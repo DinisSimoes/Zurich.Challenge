@@ -1,6 +1,6 @@
 ﻿namespace Zurich.Challenge.Domain.ValueObjects
 {
-    public readonly struct Money
+    public sealed record Money
     {
         public decimal Amount { get; }
 
