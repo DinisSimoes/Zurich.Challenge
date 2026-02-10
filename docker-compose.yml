@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: zurich_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: zurichdb
+      POSTGRES_USER: zurich
+      POSTGRES_PASSWORD: zurich123
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: src/Zurich.Challenge.Api/Dockerfile
+    container_name: zurich_api
+    depends_on:
+      - postgres
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=zurichdb;Username=zurich;Password=zurich123
+    ports:
+      - "5000:8080"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
