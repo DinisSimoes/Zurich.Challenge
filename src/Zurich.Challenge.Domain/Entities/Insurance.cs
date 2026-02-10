@@ -1,4 +1,5 @@
 ﻿using Zurich.Challenge.Domain.Common;
+using Zurich.Challenge.Domain.Exceptions;
 using Zurich.Challenge.Domain.Services;
 using Zurich.Challenge.Domain.ValueObjects;
 
@@ -40,6 +41,9 @@ namespace Zurich.Challenge.Domain.Entities
 
         public static Insurance Quote(Vehicle vehicle, Insured insured)
         {
+            if (!insured.IsAdult())
+                throw new DomainException("Insured must be at least 18 years old.");
+
             var calculation =
                 InsuranceCalculator.Calculate(vehicle.DeclaredValue);
 

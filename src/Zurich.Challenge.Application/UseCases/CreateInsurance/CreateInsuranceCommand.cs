@@ -4,8 +4,6 @@
         string Brand,
         string Model,
         decimal VehicleValue,
-        string InsuredName,
-        string InsuredCpf,
-        DateTime InsuredBirthDate
+        string InsuredCpf
     );
 }
