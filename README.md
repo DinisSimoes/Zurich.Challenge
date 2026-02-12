@@ -112,8 +112,16 @@ dotnet test
 
 ### Rodar via Docker:
 ```bash
+git clone <url-do-repositorio>
+cd zurich-challenge
 docker-compose up --build
 ````
+
+Após a inicialização dos containers, a API estará disponível em:
+
+API: http://localhost:5000
+
+Swagger: http://localhost:5000/swagger
 
 ## 📊 Endpoints Principais
 
@@ -160,4 +168,4 @@ Em um cenário real, camadas como segurança, tracing e resiliência seriam adic
 
 ## 👨‍💻 Autor
 
-Desenvolvido como parte de um desafio técnico para demonstrar práticas modernas de engenharia de software e design orientado ao domínio.
+Desenvolvido por [DinisSimoes](https://github.com/DinisSimoes) como parte de um desafio técnico para demonstrar práticas modernas de engenharia de software e design orientado ao domínio.
