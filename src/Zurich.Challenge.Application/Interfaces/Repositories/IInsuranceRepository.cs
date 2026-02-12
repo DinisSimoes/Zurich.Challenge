@@ -1,5 +1,4 @@
 ﻿using Zurich.Challenge.Application.ReadModels;
-using Zurich.Challenge.Application.UseCases.GetInsuranceReport;
 using Zurich.Challenge.Domain.Entities;
 
 namespace Zurich.Challenge.Application.Interfaces.Repositories

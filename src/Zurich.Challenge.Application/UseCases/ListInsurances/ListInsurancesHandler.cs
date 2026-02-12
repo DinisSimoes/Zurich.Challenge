@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Zurich.Challenge.Application.DTOs;
+﻿using Zurich.Challenge.Application.DTOs;
 using Zurich.Challenge.Application.Interfaces.Repositories;
 
 namespace Zurich.Challenge.Application.UseCases.ListInsurances

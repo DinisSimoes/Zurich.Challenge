@@ -3,7 +3,6 @@ using Zurich.Challenge.Application.Exceptions;
 using Zurich.Challenge.Application.Interfaces.Repositories;
 using Zurich.Challenge.Application.Interfaces.Services;
 using Zurich.Challenge.Domain.Entities;
-using Zurich.Challenge.Domain.Exceptions;
 
 namespace Zurich.Challenge.Application.UseCases.CreateInsurance
 {

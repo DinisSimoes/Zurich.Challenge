@@ -7,6 +7,7 @@
     <UserSecretsId>02527a00-2875-4793-b6ee-653fe3297084</UserSecretsId>
     <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>1591</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -25,11 +26,6 @@
   <ItemGroup>
     <ProjectReference Include="..\Zurich.Challenge.Application\Zurich.Challenge.Application.csproj" />
     <ProjectReference Include="..\Zurich.Challenge.Infrastructure\Zurich.Challenge.Infrastructure.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Configurations\" />
-    <Folder Include="Filters\" />
   </ItemGroup>
 
 </Project>

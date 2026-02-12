@@ -10,10 +10,4 @@
     <ProjectReference Include="..\Zurich.Challenge.Domain\Zurich.Challenge.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Mappings\" />
-    <Folder Include="Re\" />
-    <Folder Include="Validators\" />
-  </ItemGroup>
-
 </Project>

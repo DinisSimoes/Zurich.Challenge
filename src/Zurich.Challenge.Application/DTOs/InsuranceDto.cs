@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using Zurich.Challenge.Domain.Common;
-
-namespace Zurich.Challenge.Application.DTOs
+﻿namespace Zurich.Challenge.Application.DTOs
 {
     public sealed record InsuranceDto(
         Guid Id,

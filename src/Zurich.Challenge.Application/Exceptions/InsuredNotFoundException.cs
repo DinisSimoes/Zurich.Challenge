@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zurich.Challenge.Application.Exceptions
+﻿namespace Zurich.Challenge.Application.Exceptions
 {
     public sealed class InsuredNotFoundException : Exception
     {

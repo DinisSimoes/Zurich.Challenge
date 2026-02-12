@@ -8,14 +8,14 @@ namespace Zurich.Challenge.Domain.Entities
     public class Insurance : Entity
     {
         public Guid VehicleId { get; private set; }
-        public string InsuredCpf { get; private set; }
+        public string InsuredCpf { get; private set; } = null!;
 
-        public Money VehicleValueAtQuote { get; private set; }
+        public Money VehicleValueAtQuote { get; private set; } = null!;
 
         public decimal RiskRate { get; private set; }
-        public Money RiskPremium { get; private set; }
-        public Money PurePremium { get; private set; }
-        public Money CommercialPremium { get; private set; }
+        public Money RiskPremium { get; private set; } = null!;
+        public Money PurePremium { get; private set; } = null!;
+        public Money CommercialPremium { get; private set; } = null!;
 
         public DateTime CreatedAt { get; private set; }
 

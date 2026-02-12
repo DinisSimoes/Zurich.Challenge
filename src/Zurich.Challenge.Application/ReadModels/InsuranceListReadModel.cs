@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zurich.Challenge.Application.ReadModels
+﻿namespace Zurich.Challenge.Application.ReadModels
 {
     public sealed record InsuranceListReadModel(
         Guid Id,
