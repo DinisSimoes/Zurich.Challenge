@@ -18,7 +18,7 @@ namespace Zurich.Domain.Tests.Entities
                 Insurance.Quote(vehicle, insured);
 
             Assert.Equal(vehicle.Id, insurance.VehicleId);
-            Assert.Equal(insured.Id, insurance.InsuredId);
+            Assert.Equal(insured.Cpf, insurance.InsuredCpf);
             Assert.Equal(270.38m,
                 insurance.CommercialPremium.Amount);
         }

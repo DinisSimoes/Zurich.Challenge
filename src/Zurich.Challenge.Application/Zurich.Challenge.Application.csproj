@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <Folder Include="Mappings\" />
+    <Folder Include="Re\" />
     <Folder Include="Validators\" />
   </ItemGroup>
 
