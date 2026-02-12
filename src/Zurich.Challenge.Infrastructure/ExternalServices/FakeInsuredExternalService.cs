@@ -1,17 +1,34 @@
-﻿using Zurich.Challenge.Application.DTOs;
+﻿using Microsoft.Extensions.Logging;
+using Zurich.Challenge.Application.DTOs;
 using Zurich.Challenge.Application.Interfaces.Services;
 
 namespace Zurich.Challenge.Infrastructure.ExternalServices
 {
     public sealed class FakeInsuredExternalService : IInsuredExternalService
     {
+        private readonly ILogger<FakeInsuredExternalService> _logger;
+
+        public FakeInsuredExternalService(
+        ILogger<FakeInsuredExternalService> logger)
+        {
+            _logger = logger;
+        }
+
         public Task<InsuredDto?> GetByCpfAsync(string cpf, CancellationToken ct)
         {
             if (cpf == "00000000000")
-                return Task.FromResult<InsuredDto?>(null);
+            {
+                _logger.LogInformation(
+                    "Fetching insured data for CPF {Cpf}", cpf);
 
+                return Task.FromResult<InsuredDto?>(null);
+            }
+                
             if (cpf == "11111111111")
             {
+                _logger.LogWarning(
+                    "Minor insured detected for CPF {Cpf}", cpf);
+
                 var minor = new InsuredDto(
                     "Menor de Idade",
                     cpf,

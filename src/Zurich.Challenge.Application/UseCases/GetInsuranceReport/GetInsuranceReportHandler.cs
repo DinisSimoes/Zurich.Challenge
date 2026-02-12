@@ -16,15 +16,19 @@ namespace Zurich.Challenge.Application.UseCases.GetInsuranceReport
             GetInsuranceReportQuery query,
             CancellationToken ct)
         {
-            var insurances = await _repository.GetAllAsync(ct);
+            var projection = await _repository.GetReportAsync(ct);
 
-            if (!insurances.Any())
-                return new(0, 0, 0);
+            if (projection is null)
+            {
+                return new InsuranceReportResponse(
+                    0, 0, 0, 0);
+            }
 
             return new InsuranceReportResponse(
-                insurances.Average(x => x.VehicleValueAtQuote.Amount),
-                insurances.Average(x => x.CommercialPremium.Amount),
-                insurances.Count
+                projection.AverageVehicleValue,
+                projection.AveragePremium,
+                projection.AverageRiskPremium,
+                projection.TotalInsurances
             );
         }
     }

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zurich.Challenge.Domain.Exceptions
+﻿namespace Zurich.Challenge.Domain.Exceptions
 {
     public sealed class DomainException : Exception
     {

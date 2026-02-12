@@ -4,8 +4,8 @@ namespace Zurich.Challenge.Domain.Entities
 {
     public class Insured : Entity
     {
-        public string Name { get; private set; }
-        public string Cpf { get; private set; }
+        public string Name { get; private set; } = null!;
+        public string Cpf { get; private set; } = null!;
         public DateTime DateOfBirth { get; private set; }
 
         private Insured() { }

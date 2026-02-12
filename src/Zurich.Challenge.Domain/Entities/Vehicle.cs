@@ -5,11 +5,11 @@ namespace Zurich.Challenge.Domain.Entities
 {
     public class Vehicle : Entity
     {
-        public string Brand { get; private set; }
-        public string Model { get; private set; }
-        public Money DeclaredValue { get; private set; }
+        public string Brand { get; private set; } = null!;
+        public string Model { get; private set; } = null!;
+        public Money DeclaredValue { get; private set; } = null!;
 
-        private Vehicle() { } // EF
+        private Vehicle() { }
 
         public Vehicle(string brand, string model, decimal declaredValue)
         {
