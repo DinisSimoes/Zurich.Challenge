@@ -8,7 +8,7 @@ namespace Zurich.Challenge.Domain.Entities
     public class Insurance : Entity
     {
         public Guid VehicleId { get; private set; }
-        public Guid InsuredId { get; private set; }
+        public string InsuredCpf { get; private set; }
 
         public Money VehicleValueAtQuote { get; private set; }
 
@@ -27,7 +27,7 @@ namespace Zurich.Challenge.Domain.Entities
             InsuranceCalculationResult calculation)
         {
             VehicleId = vehicle.Id;
-            InsuredId = insured.Id;
+            InsuredCpf = insured.Cpf;
 
             VehicleValueAtQuote = vehicle.DeclaredValue;
 

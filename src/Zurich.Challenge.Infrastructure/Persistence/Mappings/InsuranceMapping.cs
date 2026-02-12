@@ -16,8 +16,9 @@ namespace Zurich.Challenge.Infrastructure.Persistence.Mappings
             builder.Property(x => x.VehicleId)
                 .IsRequired();
 
-            builder.Property(x => x.InsuredId)
-                .IsRequired();
+            builder.Property(x => x.InsuredCpf)
+            .HasMaxLength(11)
+            .IsRequired();
 
             builder.Property(x => x.RiskRate)
                 .HasPrecision(5, 4)

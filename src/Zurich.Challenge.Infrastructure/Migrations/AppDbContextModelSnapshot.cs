@@ -31,8 +31,10 @@ namespace Zurich.Challenge.Infrastructure.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<Guid>("InsuredId")
-                        .HasColumnType("uuid");
+                    b.Property<string>("InsuredCpf")
+                        .IsRequired()
+                        .HasMaxLength(11)
+                        .HasColumnType("character varying(11)");
 
                     b.Property<decimal>("RiskRate")
                         .HasPrecision(5, 4)
